@@ -1,0 +1,116 @@
+:root {
+  color-scheme: light dark;
+  --bg: #faf7f2;
+  --card: #fff;
+  --text: #2b2622;
+  --soft: #686058;
+  --accent: #6f5331;
+  --line: rgba(43, 38, 34, 0.14);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141311;
+    --card: #1e1c19;
+    --text: #f2ede4;
+    --soft: #b3aaa0;
+    --accent: #e8cfa5;
+    --line: rgba(242, 237, 228, 0.15);
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font:
+    1.1875rem/1.65 system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+}
+.wrap {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding-block: 0.75rem;
+}
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+a:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.brand {
+  font-family: Georgia, serif;
+  font-weight: 700;
+  text-decoration: none;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+}
+nav a,
+.brand,
+footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+}
+nav a {
+  padding: 0 0.6rem;
+}
+nav a[aria-current] {
+  font-weight: 700;
+  text-decoration: none;
+}
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+h1 {
+  font-size: 2.1rem;
+  margin: 1.5rem 0 0.75rem;
+}
+h2 {
+  font-size: 1.4rem;
+  margin: 2.25rem 0 0.5rem;
+}
+.icon {
+  display: block;
+  width: 112px;
+  height: 112px;
+  border-radius: 26px;
+  margin-top: 2rem;
+}
+.soft {
+  color: var(--soft);
+}
+li {
+  margin: 0.4rem 0;
+}
+.status {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 0.9rem 1.1rem;
+}
+footer {
+  border-top: 1px solid var(--line);
+  margin-top: 3rem;
+  padding: 1rem 0 2rem;
+}
